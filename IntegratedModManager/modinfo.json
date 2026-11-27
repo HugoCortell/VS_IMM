@@ -3,7 +3,7 @@
 	"modid": "integratedmodmanager",
 	"name": "Integrated Mod Manager",
 	"description": "Configure mods, apply patches, check for dependencies, and resolve mod conflicts all from inside the game.",
-	"version": "1.1.4",
+	"version": "1.1.5-pre.1",
 	"authors": [ "YangWenLi", "TheInsanityGod" ],
 	"side": "Universal",
 	"requiredOnServer": true
